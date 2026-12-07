@@ -283,3 +283,16 @@ footer {
 .autor span {
     font-size: 14px;
 }
+.boton-regresar {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #198754;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.boton-regresar:hover {
+    background-color: #146c43;
+}
